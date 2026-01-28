@@ -1,0 +1,254 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    background-color: #c08e68;
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    height: 75px;
+    
+}
+.header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.header nav a.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+.foodie {
+  position: absolute;
+  top: 25px;
+  left: 30px;
+}
+
+.hero {
+    height: 70vh; 
+    background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    color: white;
+    text-align: center;
+    animation: fadeIn 2s ease;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin-top: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+main {
+    padding: 40px;
+    min-height: 70vh;
+}
+
+
+footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 15px;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    /* background-color: #000; */
+}
+
+
+.footer {
+    background-color: #111;
+    color: #ccc;
+    text-align: center;
+    padding-top: 40px;
+}
+
+
+.social-icons {
+    margin-bottom: 25px;
+}
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    margin: 8px;
+    background-color: #fff;
+    color: #000;
+    border-radius: 50%;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #f0f0f0;
+}
+
+
+.footer-menu {
+    margin-bottom: 25px;
+}
+
+.footer-menu a {
+    color: #bbb;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.footer-menu a:hover {
+    color: #fff;
+}
+
+
+.footer-bottom {
+    background-color: #000;
+    padding: 15px ;
+    font-size: 14px;
+    width: 100%;
+    border-radius: 20px;
+}
+
+.footer-bottom span {
+    color: #fff;
+    /* font-weight: bold; */
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin-top: 10px;
+    text-transform: capitalize;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    gap: 40px;
+}
+
+.about-text {
+    flex: 1;
+    animation: slideLeft 1.5s ease;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+    animation: slideRight 1.5s ease;
+}
+
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px;
+    background: white;
+}
+
+.feature-card {
+    width: 30%;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.cta {
+    text-align: center;
+    padding: 60px;
+    background: #ff6f00;
+    color: white;
+}
+
+.cta button {
+    padding: 12px 30px;
+    border: none;
+    background: white;
+    color: #ff6f00;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+.cta button:hover {
+    transform: scale(1.1);
+}
+
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+   
+}
